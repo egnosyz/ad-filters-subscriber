@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: regex.txt
-! Last Modified: 2026-12-14 13:57:12
+! Last Modified: 2026-12-15 12:08:29
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
 ! 👇This Part Merge from: 乘风 (https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt)
 ||allyes.
@@ -95,7 +95,6 @@ CV-4923
 ||zhizhizhizhi.oss-*.aliyuncs.com^
 ||adi*.cnool.net^
 ||same*.stockstar.com^
-||ya*.dwstatic.com^
 ||ax.*.ifeng.com^
 ||impservice*.youdao.com^
 ||sam*.baby-kingdom.com^
@@ -115,6 +114,7 @@ CV-4923
 ||ac*.faxingchina.com^
 ||fpb1.chinacar.
 ||ac*.786ip.com^
+||ya*.dwstatic.com^
 ||d*.xinshipu.com^
 ||qpb*.sohu.com^
 ||static*.365inews.com^
