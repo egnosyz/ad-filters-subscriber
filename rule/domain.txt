@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: domain.txt
-! Last Modified: 2026-12-20 21:52:24
+! Last Modified: 2026-12-21 03:40:17
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
 ! 👇This Part Merge from: 乘风 (https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt)
 doubleclick.net
@@ -3441,7 +3441,6 @@ iadctest.qwapi.com^
 ||bukhscrithe.com^
 ||gloriousdenim.pro^
 ||indeedmom.com^
-||tibjkdhsma.icu^
 ||agentrylaicise.com^
 ||scatteramarth.com^
 ||gorgeirido.com^
@@ -3851,7 +3850,6 @@ iadctest.qwapi.com^
 ||lovingplant.biz^
 ||gracefulvalley.com^
 ||attuneuvito.com^
-||bimbahnsgd.icu^
 ||omegatootler.rest^
 ||cricketrock.com^
 ||fuzeszoeal.com^
@@ -4186,7 +4184,6 @@ iadctest.qwapi.com^
 ||cometaster.com^
 ||justspoisure.com^
 ||virgosclavis.com^
-||jwxggyivum.icu^
 ||indusacta.com^
 ||studyingiodineproposal.com^
 ||charmingtiger.me^
@@ -4265,7 +4262,6 @@ iadctest.qwapi.com^
 ||curl.islandglade.biz^
 ||finelotus.com^
 ||proudspoon.com^
-||infamouscomer.com^
 ||muggurssalited.com^
 ||similaroof.com^
 ||capablejeans.com^
@@ -4342,7 +4338,6 @@ iadctest.qwapi.com^
 ||pinerainstorm.com^
 ||asloader.merkur.de^
 ||naturaltoast.com^
-||massivesalad.com^
 ||loader.woxikon.co^
 ||hilllilac.com^
 ||ouchvibration.com^
@@ -4556,7 +4551,6 @@ iadctest.qwapi.com^
 ||mournerslath.com^
 ||spherecave.com^
 ||instarooliths.com^
-||gummy-debt.com^
 ||stgnvt25.cfd^
 ||fancierregula.com^
 ||caringhill.pro^
@@ -4916,7 +4910,6 @@ iadctest.qwapi.com^
 ||amidsince.com^
 ||peacefulcello.com^
 ||sanssnow.com^
-||hweianpqxl.icu^
 ||curiousbirch.mobi^
 ||slipsolidly.com^
 ||modernmoth.com^
@@ -4998,7 +4991,6 @@ iadctest.qwapi.com^
 ||trypsinneutral.com^
 ||plaitluctual.com^
 ||cranchdotal.com^
-||xwafyzovqu.icu^
 ||xiafqtaswh.icu^
 ||perfectalto.com^
 ||rainstormbloom.com^
@@ -5059,7 +5051,6 @@ iadctest.qwapi.com^
 ||scowlswitchmore.com^
 ||mashersjikungu.com^
 ||geeunlessarcade.com^
-||hweiopvvxd.icu^
 ||annussleys.com^
 ||corvoidhas.com^
 ||ermanibuddie.com^
@@ -5262,7 +5253,6 @@ iadctest.qwapi.com^
 ||startsequin.cfd^
 ||amusedlamp.com^
 ||angrilybefore.com^
-||tqbjevhkgw.icu^
 ||58686728.xyz^
 ||offendalligatorcoaleven.com^
 ||distinguishanatotal.com^
@@ -5521,7 +5511,6 @@ iadctest.qwapi.com^
 ||mountrobbervaliant.com^
 ||eveningreverencesports.com^
 ||magicalsail.com^
-||loqeuzassx.icu^
 ||arrogancelullabyjan.com^
 ||eagerangle.com^
 ||chiveyfewmets.com^
@@ -6755,6 +6744,7 @@ iadctest.qwapi.com^
 ||mtjaiko.com^
 ||btm9uso7t.com^
 ||vid12070hl.com^
+||jwxggyivum.icu^
 ||tggrurcutf.com^
 ||m3v8x28jut.com^
 ||iv6xaoopvq.com^
@@ -6836,6 +6826,7 @@ iadctest.qwapi.com^
 ||zfdfs1tpyd.com^
 ||qbyngdjq8g.com^
 ||s2dln6sdu.com^
+||infamouscomer.com^
 ||ny2oqsu7et.com^
 ||ads.yeeyi.com^
 ||hpflxxdwnbvpda.com^
@@ -7128,6 +7119,7 @@ iadctest.qwapi.com^
 ||shxubwa.xyz^
 ||jixgylusaz.icu^
 ||egvnfpnb31.com^
+||gummy-debt.com^
 ||bugs01140ko.com^
 ||gdqu.cn^
 ||d9zx24n0d.com^
@@ -7469,6 +7461,7 @@ iadctest.qwapi.com^
 ||31io8wshq.com^
 ||l4otxc.com^
 ||xo2ra1fu7.com^
+||hweianpqxl.icu^
 ||tpvqrzryebtfhu.com^
 ||thuk8hg48.com^
 ||ainb12261zh.com^
@@ -7542,6 +7535,7 @@ iadctest.qwapi.com^
 ||1hkhec0jk0.com^
 ||ajjo5hsvlp.com^
 ||ta7tfk0o2h.com^
+||xwafyzovqu.icu^
 ||symptom39.com^
 ||hacksaw37.com^
 ||annulment10.top^
@@ -7608,6 +7602,7 @@ iadctest.qwapi.com^
 ||velocity30.com^
 ||elwd3duunc.com^
 ||zj5mqsb06x.com^
+||hweiopvvxd.icu^
 ||zh4qnnf63.com^
 ||adv-sv-show.focus.cn^
 ||ii632z81q4.com^
@@ -7844,6 +7839,7 @@ iadctest.qwapi.com^
 ||xj63rov3m.com^
 ||3wzq2yxde.com^
 ||0e7mnbmbb.com^
+||tqbjevhkgw.icu^
 ||yuhn5w31n.com^
 ||1phyxws373.com^
 ||lp340p7czf.com^
@@ -8085,6 +8081,7 @@ iadctest.qwapi.com^
 ||bugs01101ko.com^
 ||fvfizj.icu^
 ||hhba03221kdh.com^
+||loqeuzassx.icu^
 ||804uptpbx.com^
 ||gsk801240hh.com^
 ||h1cn8nwng.com^
@@ -8579,6 +8576,7 @@ iadctest.qwapi.com^
 ||zcck60eqyw.world^
 ||btsel5g.com^
 ||dn1pvim4v1.com^
+||tibjkdhsma.icu^
 ||s2v36b902.com^
 ||zptfrxoaumxhnu.com^
 ||1.hao123.com^
@@ -8934,6 +8932,7 @@ iadctest.qwapi.com^
 ||kvxc7buwv3.com^
 ||hhba03211kdh.com^
 ||rgt8qby8k.com^
+||bimbahnsgd.icu^
 ||n4d3ev3m1.com^
 ||uibpd67j6.com^
 ||tkll12121nb.com^
@@ -9416,6 +9415,7 @@ iadctest.qwapi.com^
 ||d3h02f4xol.com^
 ||9kos5nsw7.com^
 ||m4dynuge4.com^
+||massivesalad.com^
 ||reversible68.com^
 ||sx2sg2t5sd.com^
 ||akcuqkr.com^
@@ -11584,7 +11584,6 @@ ubmcmm.baidustatic.com
 ||boringegotistical.com^
 ||carriedamiral.com^
 ||bleatedgeek.com^
-||cfbrjqkeoklrm.space^
 ||awberaurir.com^
 ||barelydonkeysteed.com^
 ||bizrymvwrurky.online^
@@ -11677,7 +11676,6 @@ ubmcmm.baidustatic.com
 ||amhsatowrjaf.in^
 ||bracesstot.cfd^
 ||cdn-fileserver.com^
-||cfgr5.com^
 ||alephsoutflewnicotia.cyou^
 ||bmdjhhvpdyydf.online^
 ||anteaterdriftrecast.com^
@@ -11817,7 +11815,6 @@ ubmcmm.baidustatic.com
 ||bamnvzwazmlzn.space^
 ||ccb14e7844.com^
 ||cdnpf.com^
-||cfdfasdvrrfnj.online^
 ||c9emgwai66zi.com^
 ||cciqjddkvgljm.site^
 ||bjmuqfyvinlyc.website^
@@ -12865,7 +12862,6 @@ ubmcmm.baidustatic.com
 ||advertisingiq.com^
 ||beigedevotedcockpit.com^
 ||asgwgdsjaamrl.online^
-||cfcwqpwvdtwux.online^
 ||buddievidian.com^
 ||agatanoxally.cyou^
 ||aupsuwvfyqnpf.online^
@@ -16330,7 +16326,6 @@ ubmcmm.baidustatic.com
 ||arvalgasman.shop^
 ||belovedset.com^
 ||bzux-protect.pro^
-||cfgr1.com^
 ||avrsvlkv.com^
 ||594844ca4b.com^
 ||achievablecpmrevenue.com^
@@ -16478,7 +16473,6 @@ ubmcmm.baidustatic.com
 ||atticequiles.com^
 ||azetvyqeskrcs.space^
 ||bellboymataco.qpon^
-||cfgqshboimq.com^
 ||3xeufcune6f4vciup.cfd^
 ||6zyw1j61pf5tlb1c.cfd^
 ||average-movie.com^
@@ -16507,7 +16501,6 @@ ubmcmm.baidustatic.com
 ||31cm5fq78.de^
 ||7bchhgh.de^
 ||athingjocelin.qpon^
-||cfbgxtwssfqah.online^
 ||anapirate.com^
 ||attalidtunisia.com^
 ||babyishsteak.pro^
@@ -17059,7 +17052,6 @@ ubmcmm.baidustatic.com
 ||actrkn.com^
 ||asacdn.com^
 ||adtelligent.com^
-||cfcnirllfjjai.space^
 ||bekickmohels.com^
 ||bqyfasjrctlfb.site^
 ||30tgh64jp.de^
@@ -17731,7 +17723,6 @@ ubmcmm.baidustatic.com
 ||bohiekaeuxuvi.site^
 ||amtrakcitee.com^
 ||brochousenet.qpon^
-||cfbyqcbreqgiu.online^
 ||acceptancecrowdadvertising.com^
 ||adpmbtf.com^
 ||burdscogonal.shop^
@@ -18242,7 +18233,6 @@ ubmcmm.baidustatic.com
 ||afdads.com^
 ||awryau.com^
 ||cautionpepraising.com^
-||cfdoulhmrvytg.space^
 ||blocksly.org^
 ||atmasfolksaymunda.cfd^
 ||calamitynineteenthglide.com^
@@ -18275,7 +18265,6 @@ ubmcmm.baidustatic.com
 ||bnynihjbciywe.online^
 ||2nn7r6bh1.de^
 ||bambankankie.qpon^
-||cfgjchwhixigr.online^
 ||alota.xyz^
 ||5gvci.com^
 ||behvjsweshylu.online^
@@ -18517,6 +18506,7 @@ ubmcmm.baidustatic.com
 ||ebnwqpqjhwtdb.online^
 ||dilkerturco.cyou^
 ||cqyifcjecyqhu.website^
+||cfbrjqkeoklrm.space^
 ||characterlinguinisnarl.com^
 ||clickopop1000.com^
 ||duafznjfjcpdt.space^
@@ -18622,6 +18612,7 @@ ubmcmm.baidustatic.com
 ||gntayeyzcryrn.website^
 ||fazanppq.com^
 ||formersbulls.qpon^
+||cfgr5.com^
 ||cpxinteractive.com^
 ||coryphstoma.com^
 ||cj2550.com^
@@ -18812,6 +18803,7 @@ ubmcmm.baidustatic.com
 ||entertainenslave.com^
 ||exjzuoukavbnv.space^
 ||hixxuctufod.in^
+||cfdfasdvrrfnj.online^
 ||diploiswhet.com^
 ||espfwgdkarzwj.space^
 ||expendtaping.com^
@@ -20446,6 +20438,7 @@ ubmcmm.baidustatic.com
 ||guapenamopeds.cyou^
 ||hlldhqbexrphm.site^
 ||fdcfbvikm.com^
+||cfcwqpwvdtwux.online^
 ||dishonestthee.com^
 ||ethicel.com^
 ||gingubbin.com^
@@ -20876,7 +20869,6 @@ ubmcmm.baidustatic.com
 ||fnbhgvvtisjkn.website^
 ||fullfoetus.com^
 ||dizzyshow.com^
-||hmqivs.com^
 ||coolstreamsearch.com^
 ||ciyxsrdlcmnrg.site^
 ||duchesspleasurelollipop.com^
@@ -21417,7 +21409,6 @@ ubmcmm.baidustatic.com
 ||curtaingluttonybounty.com^
 ||exaltedsleep.com^
 ||cjewz.com^
-||hmooclcwehbec.online^
 ||countyauthority.com^
 ||fawgsjeeidnjp.space^
 ||ezxkarybihqoo.space^
@@ -22040,7 +22031,6 @@ ubmcmm.baidustatic.com
 ||evasedebteefardage.cfd^
 ||drainalmost.com^
 ||ebetoni.com^
-||hmqmdnkyafnp.com^
 ||d285ff9533.com^
 ||dowcmsotnskbv.online^
 ||checkbookfort.com^
@@ -22739,7 +22729,6 @@ ubmcmm.baidustatic.com
 ||ebafewbwwguab.space^
 ||exhjzmogurbeq.site^
 ||gsmlfgysryhhm.online^
-||hmmagmmfcrld.com^
 ||chankwalliesowenia.cfd^
 ||fiizbmjzykchn.website^
 ||fovealkiters.com^
@@ -23222,7 +23211,6 @@ ubmcmm.baidustatic.com
 ||harqfvbcnfpdb.site^
 ||embrowdmarasca.com^
 ||flzrsrikaaymy.online^
-||hmmjtuwoseygq.space^
 ||cvaoabmmna.com^
 ||dolwryqlvkkql.site^
 ||gaixbgrvlxzil.space^
@@ -23379,7 +23367,6 @@ ubmcmm.baidustatic.com
 ||drurlpyshgher.website^
 ||fjsmzymmzjyck.online^
 ||glisteningfinding.pro^
-||hmicggepjcpph.space^
 ||gatnyozjjafrg.site^
 ||drunkarddignifyheather.com^
 ||deepoceandrop.biz^
@@ -23493,7 +23480,6 @@ ubmcmm.baidustatic.com
 ||ebannertraffic.com^
 ||healthvot.com^
 ||gaffprismed.com^
-||hmiozovxgweym.site^
 ||cupdknmilgfus.online^
 ||ctosrd.com^
 ||dfhvwmrsdhqex.online^
@@ -24190,7 +24176,6 @@ ubmcmm.baidustatic.com
 ||handierriley.click^
 ||hihhcbemcpeaq.space^
 ||gadspmz.com^
-||hmqejxnbcbdej.space^
 ||glomusregalia.com^
 ||elxfxkrslholc.online^
 ||glutencarlins.cfd^
@@ -25378,6 +25363,7 @@ ubmcmm.baidustatic.com
 ||dtuqkgtmvbjwg.space^
 ||duskilyboheas.com^
 ||hbjl23w8.xyz^
+||cfgr1.com^
 ||dkzfwhvpezgkk.space^
 ||concourseconquered.com^
 ||duenschdgoplh.online^
@@ -25594,6 +25580,7 @@ ubmcmm.baidustatic.com
 ||fellowunsulkysud.cyou^
 ||ftckvcencoooi.online^
 ||dsdpwl.com^
+||cfgqshboimq.com^
 ||fermagefrauen.cfd^
 ||cttnmjpplccxm.website^
 ||gbnfaehebroyq.online^
@@ -25643,6 +25630,7 @@ ubmcmm.baidustatic.com
 ||cgkgoowgputyo.site^
 ||gussame.com^
 ||flkycyeewfoea.space^
+||cfbgxtwssfqah.online^
 ||congresscaptainfatal.com^
 ||cscestvzeqfuw.site^
 ||dobytowsy.com^
@@ -25979,7 +25967,6 @@ ubmcmm.baidustatic.com
 ||edudxfkyzxux.com^
 ||heixidor.com^
 ||ebrvjdndvkvek.space^
-||hmgculxdgrblr.space^
 ||dinklyablates.com^
 ||cheerysad.pro^
 ||egojvezcvpcxsy.com^
@@ -26094,7 +26081,6 @@ ubmcmm.baidustatic.com
 ||cowshutringedlaugher.cyou^
 ||hdnthowwkeibx.online^
 ||gravenpicked.com^
-||hmixfbvzhnh.com^
 ||gwrqslmseajux.site^
 ||gwynorxqqcqxg.site^
 ||gleamedautosynaminish.cfd^
@@ -26477,6 +26463,7 @@ ubmcmm.baidustatic.com
 ||firsthandlake.com^
 ||gkzbtvtyvvktr.online^
 ||guvmmaolnk.com^
+||cfcnirllfjjai.space^
 ||djtciijwpgrxx.online^
 ||ehszycpcxrskg.website^
 ||freestar.io^
@@ -26777,7 +26764,6 @@ ubmcmm.baidustatic.com
 ||crazyworry.pro^
 ||fahaehxrtoecx.website^
 ||heresanothernicemess.com^
-||hmnjkndesffag.online^
 ||dsjdnjdwsmofh.space^
 ||h66niuy6.xyz^
 ||cxilaixzczxkx.space^
@@ -27522,6 +27508,7 @@ ubmcmm.baidustatic.com
 ||hiobplukootgn.site^
 ||footholdmummifytwig.com^
 ||ffjqjsiovhjku.site^
+||cfbyqcbreqgiu.online^
 ||cuozzjtmcmcgd.online^
 ||cmadserver.de^
 ||ciscoesfirring.guru^
@@ -28172,6 +28159,7 @@ ubmcmm.baidustatic.com
 ||ersislaqands.com^
 ||fgxsmuyzcrshu.space^
 ||favmaqyqgcirx.space^
+||cfdoulhmrvytg.space^
 ||cyxbmqbsncgll.site^
 ||czh5aa.xyz^
 ||fryhqcgovlyee.space^
@@ -28235,6 +28223,7 @@ ubmcmm.baidustatic.com
 ||dubietybialy.com^
 ||grincircus.com^
 ||cracowemovereiders.cfd^
+||cfgjchwhixigr.online^
 ||gaqxkizfpyhpc.site^
 ||gaspcommercehermione.com^
 ||creative-stat1.com^
@@ -28514,7 +28503,6 @@ ubmcmm.baidustatic.com
 ||jfawllqc.com^
 ||leadgainz.com^
 ||hunchmotherhooddefine.com^
-||onbtqgokrasec.site^
 ||jsfuz.com^
 ||lownthecia.cfd^
 ||mdzbdsviaifss.website^
@@ -29219,7 +29207,6 @@ ubmcmm.baidustatic.com
 ||mnvxdgtgqejjc.online^
 ||kvintzany.com^
 ||madeupice.com^
-||onclckip.com^
 ||indefinitefunction.com^
 ||jsmjmp.com^
 ||montleymontleyawhile.com^
@@ -30883,6 +30870,7 @@ ubmcmm.baidustatic.com
 ||nature-land1.site^
 ||lydfpyoaexlvq.site^
 ||kbhnhrkenrxcw.website^
+||hmqivs.com^
 ||nbhohrknitzvk.online^
 ||nyowisuptywgt.online^
 ||mbvlmz.com^
@@ -31460,6 +31448,7 @@ ubmcmm.baidustatic.com
 ||ocmhood.com^
 ||letdownlyricallyquarry.com^
 ||infonewsz.care^
+||hmooclcwehbec.online^
 ||lzxdx24yib.com^
 ||laxsqiibtpijk.site^
 ||lawnletunnoted.cfd^
@@ -32110,6 +32099,7 @@ ubmcmm.baidustatic.com
 ||iggfwsbqonyyw.online^
 ||melancholylucidity.com^
 ||krumanunsmote.com^
+||hmqmdnkyafnp.com^
 ||mbjrkmms.com^
 ||installspal.com^
 ||ihywcnzlauulc.space^
@@ -32399,7 +32389,6 @@ ubmcmm.baidustatic.com
 ||lumujmndxyyzm.website^
 ||majorcharacter.com^
 ||modents-diance.com^
-||onclckbnr.com^
 ||inwithnonplus.cfd^
 ||kfhtyotsvfuie.com^
 ||kqtvtoydzrfqc.site^
@@ -32568,7 +32557,6 @@ ubmcmm.baidustatic.com
 ||insightspendadvancement.com^
 ||mfksoedbqfqnr.space^
 ||marebeenewly.com^
-||onclckbn.net^
 ||octectlycopin.com^
 ||linleynuba.com^
 ||mappycentare.com^
@@ -32677,7 +32665,6 @@ ubmcmm.baidustatic.com
 ||mdtxlejxyazvg.online^
 ||mwiocaumywnwx.online^
 ||hynpvkrwdyyaj.website^
-||onatallcolumn.com^
 ||nghnbogvkojlk.space^
 ||icelessbogles.com^
 ||kpubcpxbliofy.com^
@@ -32818,6 +32805,7 @@ ubmcmm.baidustatic.com
 ||jfezwogpa.com^
 ||kxapewakwxtyy.site^
 ||odklzhubnglgy.space^
+||hmmagmmfcrld.com^
 ||igrainedustoutbeam.cfd^
 ||mybniopsiqcmj.site^
 ||hueadsxml.com^
@@ -32859,7 +32847,6 @@ ubmcmm.baidustatic.com
 ||jeront.xyz^
 ||nipterlibbard.com^
 ||ixrrzaiiucxla.site^
-||onbdwuzu.in^
 ||ntcpsljddomwh.online^
 ||linenetibicen.cyou^
 ||maniwhfgcqfvz.site^
@@ -33295,6 +33282,7 @@ ubmcmm.baidustatic.com
 ||mysidaejackals.qpon^
 ||nksrruchodgda.online^
 ||ojnzzwsshjjqn.website^
+||hmmjtuwoseygq.space^
 ||ieeucpssxsepw.online^
 ||jeeplaeti.cfd^
 ||mkjuynhpyzwiv.space^
@@ -33474,7 +33462,6 @@ ubmcmm.baidustatic.com
 ||iegzaknrowaju.online^
 ||ikrluvzleiqze.online^
 ||icxyqoonmogdn.online^
-||onbzmxyhzfnff.space^
 ||jyzkut.com^
 ||kjvyfryzmcpys.online^
 ||nfvhaykwspcus.website^
@@ -33491,6 +33478,7 @@ ubmcmm.baidustatic.com
 ||llsofpbwwufml.online^
 ||irduunijdrixi.site^
 ||jvxzqiwzgxglg.website^
+||hmicggepjcpph.space^
 ||luuming.com^
 ||minhagkrait.com^
 ||ofdewygzwpvjh.com^
@@ -33612,6 +33600,7 @@ ubmcmm.baidustatic.com
 ||jxtzwthmfqppv.website^
 ||ohfuuzzotyffr.online^
 ||mgtsnwzyyshwb.website^
+||hmiozovxgweym.site^
 ||ogfna.net^
 ||imriphvynan.com^
 ||imprasavariac.com^
@@ -34284,6 +34273,7 @@ ubmcmm.baidustatic.com
 ||omcmpwpsaumed.site^
 ||humiliatedbreeches.com^
 ||oathayrhagite.com^
+||hmqejxnbcbdej.space^
 ||jugloubhtiluv.website^
 ||lodfzblnojzfd.site^
 ||nlsmhyylwozop.site^
@@ -34593,7 +34583,6 @@ ubmcmm.baidustatic.com
 ||mxoiuuceaesfg.space^
 ||mqmahmrlkkbwl.website^
 ||oesfttkjiqxcr.space^
-||oncettagantsl.cyou^
 ||mguxmveyfwdyo.space^
 ||mzypnfarkhqww.site^
 ||nnyebjaqiuiws.site^
@@ -35772,7 +35761,6 @@ ubmcmm.baidustatic.com
 ||jibstayicefishberne.cyou^
 ||nbjlvyeegheug.site^
 ||nepnnqptxxjtv.site^
-||onclckmetrics.com^
 ||kanoodle.com^
 ||meantimenourishclothes.com^
 ||iijwomwwwfhrz.online^
@@ -35993,6 +35981,7 @@ ubmcmm.baidustatic.com
 ||novitydarkeys.com^
 ||mujwqivmsqpzf.site^
 ||jqacpuetzhjta.space^
+||hmgculxdgrblr.space^
 ||mycasinoaccounts.com^
 ||jfkafbywbcgqh.space^
 ||meshedunwived.com^
@@ -36108,6 +36097,7 @@ ubmcmm.baidustatic.com
 ||lyeryfabula.rest^
 ||monetarysportystamp.com^
 ||lyhrrwajcfvjg.online^
+||hmixfbvzhnh.com^
 ||lpglnmmckehmt.site^
 ||minosurgence.com^
 ||nqn7la7.de^
@@ -36561,7 +36551,6 @@ ubmcmm.baidustatic.com
 ||limitationluck.com^
 ||marovia.cc^
 ||nickelfrogman.click^
-||onclckinp.com^
 ||laveersbumfchasers.cyou^
 ||jazzygeneral.cyou^
 ||kfcevsqyahjej.space^
@@ -36762,6 +36751,7 @@ ubmcmm.baidustatic.com
 ||nrhppsqgkbqgd.website^
 ||leyudceditkcm.website^
 ||mhnzcdghwawjvq.com^
+||hmnjkndesffag.online^
 ||kistopctxrvar.online^
 ||kjitkhmrqxhmz.online^
 ||kkyferlxdlabg.com^
@@ -37882,7 +37872,6 @@ ubmcmm.baidustatic.com
 ||ngcufsbnyq.com^
 ||hoanxhazxowrv.site^
 ||iahnnpirzmphe.space^
-||onclckinpg.com^
 ||kickupsblackey.cyou^
 ||inadmissibleeyewitness.com^
 ||nominatedefendant.com^
@@ -38496,7 +38485,6 @@ ubmcmm.baidustatic.com
 ||pbhfjbikzvyxc.space^
 ||spice-sugar.net^
 ||snitzparsecs.cfd^
-||togvnrchpuflt.site^
 ||relearnopahs.com^
 ||popcpm.com^
 ||ptwmjmp.com^
@@ -38507,6 +38495,7 @@ ubmcmm.baidustatic.com
 ||ricnrpnijosnm.site^
 ||screenhurtfuldelicatessen.com^
 ||revelationnineteen.com^
+||onbtqgokrasec.site^
 ||struvlichi.com^
 ||ridingpertconquest.com^
 ||spiritscaution.com^
@@ -38549,7 +38538,6 @@ ubmcmm.baidustatic.com
 ||tannasecoart.cfd^
 ||teecallclints.rest^
 ||pokiestsyphon.cyou^
-||togxfwvfslruy.space^
 ||siemsmpmfonft.online^
 ||politicalfill.com^
 ||ozarkuprears.click^
@@ -38820,7 +38808,6 @@ ubmcmm.baidustatic.com
 ||otidaeleones.com^
 ||sotzfabkmdzwt.space^
 ||qnfhrgxttmget.site^
-||toggedsawalifanti.qpon^
 ||ouxwunbncunyap.com^
 ||reemilsie.com^
 ||tangostornal.click^
@@ -39146,8 +39133,8 @@ ubmcmm.baidustatic.com
 ||pencillacklesslackless.com^
 ||qrayduqzmtuhl.online^
 ||ruloc.com^
-||toftmenlenaean.cyou^
 ||p6n0g0ia.xyz^
+||onclckip.com^
 ||palatablebath.pro^
 ||prowlgrabbed.com^
 ||smallfunnybears.com^
@@ -39459,7 +39446,6 @@ ubmcmm.baidustatic.com
 ||piezmeyntraf.com^
 ||prlqvaxljviwu.site^
 ||rbtget.com^
-||toffeesdrieghdozer.cfd^
 ||oygriuqguwqbi.website^
 ||rodgerlaziest.com^
 ||swnviqgqvltkw.website^
@@ -41148,7 +41134,6 @@ ubmcmm.baidustatic.com
 ||rzxjwryfzkmsm.site^
 ||qnbxtbihgeifi.online^
 ||pliantdecimus.cyou^
-||togotosleepbutju.com^
 ||rufflefireballcherries.com^
 ||peptidsrepage.rest^
 ||quawplup.cfd^
@@ -42428,6 +42413,7 @@ ubmcmm.baidustatic.com
 ||sfnslwvfjjder.space^
 ||rdwmct.com^
 ||servetraff.com^
+||onclckbnr.com^
 ||pishedbyssal.com^
 ||opybofbydoquo.site^
 ||pevchoxqaflhu.website^
@@ -42435,7 +42421,6 @@ ubmcmm.baidustatic.com
 ||tmwzkukvxwdzl.website^
 ||rhnyglwshzaya.website^
 ||supaoyedsvqnb.site^
-||togatecouthly.com^
 ||skeetads.com^
 ||poiqvjvfigtej.space^
 ||spktdsjraqfae.space^
@@ -42582,6 +42567,7 @@ ubmcmm.baidustatic.com
 ||reacheffecti.work^
 ||scindtannase.click^
 ||titherbemuck.cfd^
+||onclckbn.net^
 ||otdnnpfnqinil.space^
 ||textureblaze.co^
 ||strettechoco.com^
@@ -42697,6 +42683,7 @@ ubmcmm.baidustatic.com
 ||rzbbqovsrrugf.space^
 ||padskis.com^
 ||sycbfontoeehr.online^
+||onatallcolumn.com^
 ||procmarbled.rest^
 ||qhfndhrhdcump.site^
 ||rzqhwdljfufdn.online^
@@ -42884,6 +42871,7 @@ ubmcmm.baidustatic.com
 ||owmvwuaeledta.space^
 ||thoughtfulperiodicescalator.com^
 ||snsdvxsisyfep.space^
+||onbdwuzu.in^
 ||relatumrorid.com^
 ||sixmossin.com^
 ||rectadesc.cfd^
@@ -43457,6 +43445,7 @@ ubmcmm.baidustatic.com
 ||profitable-grocery.com^
 ||ozxmumjmya.in^
 ||storybeyondroughly.com^
+||onbzmxyhzfnff.space^
 ||rivlathieeton.cfd^
 ||purreickinklykotows.qpon^
 ||owdkghznkkocb.online^
@@ -44593,6 +44582,7 @@ ubmcmm.baidustatic.com
 ||rjriaawxynuek.website^
 ||sciancoaler.com^
 ||shannycased.cfd^
+||oncettagantsl.cyou^
 ||tibicencoelect.click^
 ||qbjjhdagqlpbm.site^
 ||skulpgodlikeagamous.cyou^
@@ -45514,7 +45504,6 @@ ubmcmm.baidustatic.com
 ||pinklycasinet.cyou^
 ||rihbxnftttvlp.website^
 ||sparkpcgames.com^
-||toheroatheism.cfd^
 ||skfteochnscwc.online^
 ||plxserve.com^
 ||scazontunings.com^
@@ -45787,6 +45776,7 @@ ubmcmm.baidustatic.com
 ||scmfdhzvvw.com^
 ||soojeeattaboy.com^
 ||rbipvkasmggrm.site^
+||onclckmetrics.com^
 ||qvguycxjhleob.online^
 ||servetordinal.rest^
 ||scioltoconchoremans.cfd^
@@ -45797,7 +45787,6 @@ ubmcmm.baidustatic.com
 ||ovl5wpmtgytz8qch92ilkxkektpr.cfd^
 ||stableaspect.com^
 ||smaltska.com^
-||togmevfvodxln.online^
 ||qqjtldyoobxpo.online^
 ||ovtgamosh.in^
 ||parlordenialrummage.com^
@@ -46114,7 +46103,6 @@ ubmcmm.baidustatic.com
 ||salesmanrespectivedenunciation.com^
 ||soft-com.biz^
 ||pimqacihydhna.site^
-||tognrhqgiyaja.online^
 ||rudbpghbbucqg.online^
 ||spotlessbreakfast.com^
 ||rqjpjwzmehrti.space^
@@ -46604,6 +46592,7 @@ ubmcmm.baidustatic.com
 ||tamxlmwxtizil.website^
 ||palmyclarre.cyou^
 ||onclickpredictiv.com^
+||onclckinp.com^
 ||ptlnonnvinedq.site^
 ||socalledpushedcollege.com^
 ||scarambiguousdonkey.com^
@@ -46763,7 +46752,6 @@ ubmcmm.baidustatic.com
 ||swatowbetokenganam.cfd^
 ||server4ads.com^
 ||rwupvdrxiaeyk.online^
-||toguefallace.cfd^
 ||proclaimsaneconviction.com^
 ||sealercurette.cyou^
 ||otqmunvibzp.in^
@@ -47851,6 +47839,7 @@ ubmcmm.baidustatic.com
 ||parchedplay.com^
 ||shamoysburlesksolacer.cyou^
 ||thanksgivingdelights.com^
+||onclckinpg.com^
 ||s99s.net^
 ||plaintive-east.pro^
 ||oticlemures.cyou^
@@ -48479,6 +48468,7 @@ ubmcmm.baidustatic.com
 ||voeqzuuvnwpad.website^
 ||xrujupffivxxb.space^
 ||whtnjvjjiyltx.online^
+||togvnrchpuflt.site^
 ||wfpinwale.com^
 ||ujscdn.com^
 ||zuxzlneibpenk.website^
@@ -48533,6 +48523,7 @@ ubmcmm.baidustatic.com
 ||zuidyahjryyff.site^
 ||tracksresteal.click^
 ||yxrzwtveozhfv.website^
+||togxfwvfslruy.space^
 ||whensobrehon.rest^
 ||vmpdmfacpctto.space^
 ||ygbjoob9by1g5gvz5.cfd^
@@ -48797,6 +48788,7 @@ ubmcmm.baidustatic.com
 ||wattmanfloria.cyou^
 ||wowvjkcrbsody.space^
 ||xzesmujr.in^
+||toggedsawalifanti.qpon^
 ||xms.lol^
 ||zferbkcfprilb.space^
 ||vewpxodougmmt.site^
@@ -49063,6 +49055,7 @@ ubmcmm.baidustatic.com
 ||uvvhimqchjcvq.site^
 ||xnnrvursrpyid.space^
 ||ztrack.online^
+||toftmenlenaean.cyou^
 ||vrbcaluweg.com^
 ||umbretturb.com^
 ||zollechidingseeding.cyou^
@@ -49272,6 +49265,7 @@ ubmcmm.baidustatic.com
 ||wattsstaxiscollins.cfd^
 ||vmwoxqroobncg.online^
 ||traffective.cloud^
+||toffeesdrieghdozer.cfd^
 ||yjkskpoeydskz.space^
 ||weatherplllatform.com^
 ||wqonzyhaudivv.space^
@@ -50483,6 +50477,7 @@ ubmcmm.baidustatic.com
 ||udppercfezmis.online^
 ||tvtxgenugxqtr.online^
 ||wvvcwrtyfgdrw.com^
+||togotosleepbutju.com^
 ||viperishly.com^
 ||veskmyjmoiovz.website^
 ||undimpintidbugseed.cyou^
@@ -51477,6 +51472,7 @@ ubmcmm.baidustatic.com
 ||23.109.248.229^
 ||yalipxglgamod.site^
 ||triczjnzuktsh.website^
+||togatecouthly.com^
 ||yuckelobongo.com^
 ||tzttazld.com^
 ||vwrcxelybtlkv.site^
@@ -53976,6 +53972,7 @@ ubmcmm.baidustatic.com
 ||waxgsiqltpeaa.online^
 ||zinnrakakurnm.online^
 ||zestierjambone.com^
+||toheroatheism.cfd^
 ||wsdazglmaboql.store^
 ||zpveapgfsqcty.online^
 ||xswvoonrbxj.com^
@@ -54188,6 +54185,7 @@ ubmcmm.baidustatic.com
 ||wcwxkbakmbtct.space^
 ||xcjpzefoktujd.site^
 ||xxkcygkzdchkf.space^
+||togmevfvodxln.online^
 ||usertag.online^
 ||xdhdubnhaymal.site^
 ||vdulz.org^
@@ -54451,6 +54449,7 @@ ubmcmm.baidustatic.com
 ||yads.tech^
 ||ykubfwztpzpvg.website^
 ||z3pjy4pj6gev1r3.rest^
+||tognrhqgiyaja.online^
 ||udwhjufhukjbda.com^
 ||xframbahdxnur.site^
 ||ykaphydsqfbkv.site^
@@ -54939,6 +54938,7 @@ ubmcmm.baidustatic.com
 ||trpool.org^
 ||tropeicplied.com^
 ||xjxvxqfrrdszg.site^
+||toguefallace.cfd^
 ||visitstats.com^
 ||xvenqhybvuwqw.online^
 ||vpilwxirssxod.site^
